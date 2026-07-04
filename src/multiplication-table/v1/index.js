@@ -1,3 +1,6 @@
+// Escreva um algoritmo que apresente a tabuada de um numero n, comecando por n x 1 até n x 10. Lembre-se de organizar os calculos em ordem crescente e de apresentar o resultado de cada multiplicacao.
+
+
 import promptSync from "prompt-sync";
 
 const prompt = promptSync () ;

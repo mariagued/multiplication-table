@@ -1,3 +1,5 @@
+//Elabore um algoritmo que leia uma sequência de números inteiros informados pelo usuário e calcule a soma dos números lidos. A entrada de dados deve ser encerrada quando o usuário digitar zero. Então o algoritmo deve exibir o resultado da soma.
+
 import PromptSync from "prompt-sync";
 
 const prompt = PromptSync();

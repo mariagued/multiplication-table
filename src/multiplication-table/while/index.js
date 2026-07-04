@@ -1,3 +1,5 @@
+//A entrada em dois números inteiros, n e m. O número n representa o valor base da tabuada, e m indica até qual multiplicador a tabuada de n deve ser calculado.
+
 import promptSync from "prompt-sync";
 
 const prompt = promptSync();

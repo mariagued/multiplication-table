@@ -1,3 +1,5 @@
+//Escreva um algoritmo que leia dois numeros e permita ao usuario escolher uma operação aritmética a ser realizada entre esses dois numeros. O algoritmo deve apresentar um menu com as 4 operações básicas de cálculo e, com base na escolha do usuario, realizar o calculo e mostrar o resultado. Lembre-se que não existe divisao por zero.
+
 import PromptSync from "prompt-sync";
 
 const prompt = PromptSync();
